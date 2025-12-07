@@ -1,1 +1,2 @@
+backend/*.csv filter=lfs diff=lfs merge=lfs -text
 backend/dataset.csv filter=lfs diff=lfs merge=lfs -text
